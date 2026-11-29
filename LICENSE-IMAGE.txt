@@ -1,0 +1,5 @@
+The composite entry image (entry.png) is licensed under the Creative
+Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0),
+because it incorporates CC BY-SA photographs; see CREDITS.md for the
+individual photo licences and authors. The program code in this
+repository (main.ts) is under the MIT licence in LICENSE.
